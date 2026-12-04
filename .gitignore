@@ -1,0 +1,14 @@
+# This repository is the public profile. No application code, build output,
+# environment files or captured mail belong here.
+.next*/
+node_modules/
+.env
+.env.*
+!.env.example
+.mail/
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+.delivery/
+data/
